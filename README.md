@@ -1,9 +1,15 @@
 # Nasjonalbiblioteket metadata provider
 
+> Unofficial. Not made by or affiliated with Nasjonalbiblioteket, Sikt, Bokbasen or BookOrbit.
+
 BookOrbit metadata for Norwegian books from [Nasjonalbiblioteket](https://www.nb.no), the National
 Library of Norway. Through legal deposit it catalogues essentially every book published in Norway,
-new releases included. Descriptions and publisher covers come from Sikt's contents service (the
-one behind [Oria](https://oria.no)), which serves the publishers' own texts from Bokbasen by ISBN.
+new releases included.
+
+Descriptions and publisher covers come from Sikt's contents service, the one behind the description
+pages in [Oria](https://oria.no). It serves the publishers' own texts from Bokbasen by ISBN. It is not
+a documented API, and the texts and covers belong to their publishers: the provider passes them on
+for your own library and stores nothing.
 
 It runs beside BookOrbit as a small container. It is Go with the standard library only, built on the
 [Go starter](https://github.com/bookorbit/bookorbit-metadata-providers/tree/main/starters/go), and the
@@ -92,8 +98,10 @@ with `Retry-After` when NB throttles or the queue is long, `502` when NB fails.
 - **No series numbers and no ratings.** NB has neither.
 - **Older and foreign editions** often have no ISBN, so they get no description and only NB's scan,
   or no cover at all.
-- **Why not ark.no?** It uses the ISBN in its URLs, but all automated traffic, `robots.txt`
-  included, is stopped by a bot checkpoint. NB has the same books through an open, official API.
+- **The contents service is not a documented API** and may change or go away. Descriptions and
+  publisher covers would then stop, while everything from NB carries on. `ENRICH_DESCRIPTIONS=false`
+  turns it off.
+- **Why not ark.no?** ark.no doesn't allow automated access, so this uses NB's open API instead.
 
 ## Development
 
@@ -110,29 +118,19 @@ the provider running:
 cd bookorbit-metadata-providers/conformance && go run . -url http://localhost:8080 -query "Hodejegerne"
 ```
 
-## Releasing
+## Maintaining
 
-1. Bump `version` in `main.go`. BookOrbit keys its cache on it, so bump it with every change to the
-   answers. Keep `providerKey` as it is forever.
-2. Tag and push: `git tag v0.1.0 && git push origin v0.1.0`. The
-   [publish workflow](.github/workflows/publish.yml) tests, checks that the tag matches `version`, and
-   pushes `ghcr.io/<owner>/nasjonalbiblioteket-provider` as `0.1.0`, `0.1` and `latest`, for amd64 and
-   arm64.
-3. The first time only, make the package public: open it from your GitHub profile's **Packages**
-   tab, then **Package settings > Change visibility > Public**.
+- **Release:** bump `version` in `main.go` with every change to the answers, since BookOrbit keys its
+  cache on it. Then `git tag vX.Y.Z && git push origin vX.Y.Z`. The
+  [publish workflow](.github/workflows/publish.yml) tests, checks that the tag matches `version`, and
+  pushes `ghcr.io/aslakhaege/nasjonalbiblioteket-provider` as `X.Y.Z`, `X.Y` and `latest`, for amd64
+  and arm64.
+- **The key `nasjonalbiblioteket` never changes.** BookOrbit files every id under it.
+- **BookOrbit's directory:** the entry in [`directory-entry.json`](directory-entry.json) is what is
+  listed in
+  [`directory.json`](https://github.com/bookorbit/bookorbit-metadata-providers/blob/main/directory.json).
+  Bump its `version` there with each release, so admins are offered the current image.
 
-## Submitting to BookOrbit
+## License
 
-BookOrbit offers the providers listed in
-[`directory.json`](https://github.com/bookorbit/bookorbit-metadata-providers/blob/main/directory.json)
-under **Available to install**. Providers hosted in their own repositories are listed there too.
-
-1. Publish a release and make the image public (above).
-2. Fork `bookorbit/bookorbit-metadata-providers` and add the entry in
-   [`directory-entry.json`](directory-entry.json) to the `providers` list in `directory.json`, in
-   alphabetical order by key (after `moly`, before `romanceio`).
-3. Open a pull request titled `feat(directory): add Nasjonalbiblioteket provider`.
-4. With each later release, bump `version` there too, so admins are offered the current image.
-
-You can also announce it in a
-[Community Discussion](https://github.com/bookorbit/bookorbit/issues/new?template=discussion.yml).
+MIT, see [LICENSE](LICENSE).

@@ -54,7 +54,7 @@ func main() {
 		NBAPI:       env("NB_API", "https://api.nb.no/catalog/v1"),
 		ContentsAPI: env("CONTENTS_API", "https://api.bibs.aws.unit.no/contents"),
 		CoverBase:   env("CONTENTS_COVER_BASE", "https://contents.bibs.aws.unit.no/"),
-		UserAgent:   env("USER_AGENT", "nasjonalbiblioteket-provider/"+version+" (+https://github.com/aslakhaege/arkno-bookorbit)"),
+		UserAgent:   env("USER_AGENT", "nasjonalbiblioteket-provider/"+version+" (+https://github.com/aslakhaege/nb-metadata-bookorbit)"),
 		Interval:    time.Duration(envInt("REQUEST_INTERVAL_MS", 250)) * time.Millisecond,
 		Enrich:      env("ENRICH_DESCRIPTIONS", "true") != "false",
 	})
