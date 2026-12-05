@@ -15,6 +15,7 @@ func TestPersonName(t *testing.T) {
 		"Ibsen, Henrik, 1828-1906":        "Henrik Ibsen",
 		"Nesbø, Jo, 1960-":                "Jo Nesbø",
 		"Electronic Arts Inc.":            "Electronic Arts Inc.",
+		"Goethe, [Johann Wolfgang von]":   "Johann Wolfgang von Goethe",
 	}
 	for in, want := range cases {
 		if got := personName(in); got != want {
@@ -52,6 +53,15 @@ func TestTitleOf(t *testing.T) {
 	m.Title = "Minnesota : roman"
 	if title, sub := titleOf(m); title != "Minnesota" || sub != "" {
 		t.Errorf("genre label kept as subtitle: %q / %q", title, sub)
+	}
+	m.Title = "Den  unge Werthers lidelser"
+	m.TitleInfos = append(m.TitleInfos, struct {
+		Title    string `json:"title"`
+		SubTitle string `json:"subTitle"`
+		Type     string `json:"type"`
+	}{Title: "unge Werthers lidelser"})
+	if title, _ := titleOf(m); title != "Den unge Werthers lidelser" {
+		t.Errorf("leading article lost: %q", title)
 	}
 	m.Title = "Kniv : en Harry Hole-thriller / Jo Nesbø"
 	if title, sub := titleOf(m); title != "Kniv" || sub != "en Harry Hole-thriller" {
@@ -109,9 +119,13 @@ func TestYearAndLanguage(t *testing.T) {
 	var m nbMetadata
 	m.Languages = []struct {
 		Code string `json:"code"`
-	}{{"xxx"}, {"nno"}}
+	}{{"nno"}, {"nob"}}
 	if got := languageOf(m); got != "nn" {
 		t.Errorf("languageOf = %q", got)
+	}
+	m.Languages[0].Code = "cze"
+	if got := languageOf(m); got != "" {
+		t.Errorf("a Czech edition answered language %q", got)
 	}
 }
 

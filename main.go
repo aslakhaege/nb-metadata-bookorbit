@@ -18,7 +18,7 @@ import (
 )
 
 // Bump with every change to the answers: BookOrbit keys its cache on it.
-const version = "0.1.0"
+const version = "0.2.0"
 
 // The permanent key BookOrbit files every id under. Never change it.
 const providerKey = "nasjonalbiblioteket"

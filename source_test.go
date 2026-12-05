@@ -24,6 +24,9 @@ var searchFixtures = map[string]string{
 	`title:"Blodmåne" AND namecreators:"Nesbø"`:                         "search-title-blodmane-nesbo",
 	`title:"Minnesota" AND namecreators:"Nesbø"`:                        "search-title-minnesota-nesbo",
 	`title:"Harry Potter og de vises stein" AND namecreators:"Rowling"`: "search-title-harry-potter-rowling",
+	`title:"Doppler" AND namecreators:"Loe"`:                            "search-title-doppler-loe",
+	`title:"Den unge Werthers lidelser" AND namecreators:"Goethe"`:      "search-title-werther-goethe",
+	`title:"Hanna"`: "search-title-hanna",
 }
 
 func (f *fakeUpstream) asked() []string {
@@ -265,5 +268,50 @@ func TestPacerTurnsALongQueueIntoA429(t *testing.T) {
 	var limited *RateLimitedError
 	if err := p.wait(context.Background()); !errors.As(err, &limited) {
 		t.Fatalf("third call: %v", err)
+	}
+}
+
+func TestNorwegianEditionsComeBeforeTranslations(t *testing.T) {
+	result, err := (&fakeUpstream{}).start(t).Search(context.Background(), Query{Title: "Doppler", Author: "Erlend Loe", Limit: 5})
+	if err != nil || len(result.Matches) == 0 {
+		t.Fatalf("result = %+v, err %v", result, err)
+	}
+	first := result.Matches[0]
+	if first.LanguageCode != "no" || !strings.HasPrefix(first.ISBN13, "97882") {
+		t.Fatalf("first = %s %s %s", first.Title, first.LanguageCode, first.ISBN13)
+	}
+	for _, book := range result.Matches {
+		if strings.HasPrefix(book.ISBN13, "978807") && book.LanguageCode == "no" {
+			t.Fatalf("the Czech edition is labelled Norwegian: %+v", book)
+		}
+	}
+}
+
+func TestATitleWithALeadingArticleMatchesExactly(t *testing.T) {
+	result, err := (&fakeUpstream{}).start(t).Search(context.Background(), Query{Title: "Den unge Werthers lidelser", Author: "Goethe", Limit: 5})
+	if err != nil || len(result.Matches) == 0 {
+		t.Fatalf("result = %+v, err %v", result, err)
+	}
+	if got := result.Matches[0].Title; got != "Den unge Werthers lidelser" {
+		t.Fatalf("first title = %q", got)
+	}
+	if last := result.Matches[len(result.Matches)-1]; !strings.HasPrefix(last.Title, "Werther") {
+		t.Fatalf("the opera libretto is not last: %q", last.Title)
+	}
+}
+
+func TestABookByAnotherAuthorIsNeverOffered(t *testing.T) {
+	fake := &fakeUpstream{}
+	result, err := fake.start(t).Search(context.Background(), Query{Title: "Hanna", Author: "Anne B. Ragde", Limit: 5})
+	if err != nil || len(result.Matches) != 0 {
+		t.Fatalf("offered %+v, err %v", result.Matches, err)
+	}
+	if got := fake.asked(); len(got) != 2 || got[1] != `title:"Hanna"` {
+		t.Fatalf("asked %q", got)
+	}
+	// Without an author, the title alone decides.
+	result, err = fake.start(t).Search(context.Background(), Query{Title: "Hanna", Limit: 5})
+	if err != nil || len(result.Matches) == 0 || result.Matches[0].Title != "Hanna" {
+		t.Fatalf("result = %+v, err %v", result, err)
 	}
 }

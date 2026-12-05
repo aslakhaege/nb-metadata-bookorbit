@@ -1,0 +1,200 @@
+{
+ "page": {
+  "number": 0,
+  "size": 20,
+  "totalElements": 3,
+  "totalPages": 1
+ },
+ "_embedded": {
+  "items": [
+   {
+    "id": "e56c0fd5a977d7cddffd3b6a543d124d",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2014111708097_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2014111708097_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "sesamId": "e56c0fd5a977d7cddffd3b6a543d124d"
+     },
+     "title": "Den  unge Werthers lidelser",
+     "titleInfos": [
+      {
+       "title": "unge Werthers lidelser"
+      },
+      {
+       "title": "Die Leiden des jungen Werther Dansk",
+       "type": "uniform"
+      },
+      {
+       "title": "Faust",
+       "type": "alternative"
+      },
+      {
+       "title": "Hovedværker af Verdenslitteraturen",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "date": "1749-1832",
+       "name": "Goethe, Johann Wolfgang von",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Gyldendalske Boghandel",
+      "issued": "1928"
+     },
+     "languages": [
+      {
+       "code": "dan"
+      }
+     ],
+     "pageCount": 411,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {}
+    }
+   },
+   {
+    "id": "c452c9919b7d9751c18f46ab1e98b1e6",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2021042148547_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2021042148547_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "sesamId": "c452c9919b7d9751c18f46ab1e98b1e6"
+     },
+     "title": "Den  unge Werthers lidelser",
+     "titleInfos": [
+      {
+       "title": "unge Werthers lidelser"
+      },
+      {
+       "title": "Werters lidelser",
+       "type": "alternative"
+      },
+      {
+       "title": "Die Leiden des jungen Werther Norsk",
+       "type": "uniform"
+      },
+      {
+       "title": "Werthers lidelser",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "date": "1749-1832",
+       "name": "Goethe, Johann Wolfgang von",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "date": "1887-1932",
+       "name": "Hiorth-Schøyen, Rolf",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "Helge Erichsen",
+      "issued": "1915"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      },
+      {
+       "code": "ger",
+       "objectPart": "translation"
+      }
+     ],
+     "pageCount": 395,
+     "mediaTypes": [
+      "bøker"
+     ]
+    }
+   },
+   {
+    "id": "d2a74777d562a0a8721b9655eec86675",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2016111848093_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2016111848093_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "sesamId": "d2a74777d562a0a8721b9655eec86675"
+     },
+     "title": "Werther : lyrisk opera i fire akter av Jules Massenet bygget over J.W. von Goethes roman Den unge Werthers lidelser",
+     "titleInfos": [
+      {
+       "subTitle": "lyrisk opera i fire akter av Jules Massenet bygget over J.W. von Goethes roman Den unge Werthers lidelser",
+       "title": "Werther"
+      }
+     ],
+     "people": [
+      {
+       "date": "1842-1912",
+       "name": "Massenet, Jules"
+      },
+      {
+       "date": "1749-1832",
+       "name": "Goethe, Johann Wolfgang von"
+      },
+      {
+       "date": "1939-",
+       "name": "Levin, Mona"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Den norske opera",
+      "issued": "2003"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      }
+     ],
+     "pageCount": 29,
+     "mediaTypes": [
+      "bøker"
+     ]
+    }
+   }
+  ]
+ }
+}

@@ -170,17 +170,20 @@ var genreSubtitles = map[string]bool{
 	"ein roman": true, "roman for ungdom": true,
 }
 
+// titleOf reads the title from the record's display title. titleInfos is only a fallback, because it
+// leaves out a leading article: "Den unge Werthers lidelser" is stored there as "unge Werthers lidelser".
 func titleOf(m nbMetadata) (title, subtitle string) {
-	for _, info := range m.TitleInfos {
-		if info.Type == "" && strings.TrimSpace(info.Title) != "" {
-			title, subtitle = info.Title, info.SubTitle
-			break
-		}
-	}
-	if title == "" {
-		title = m.Title
+	title = strings.Join(strings.Fields(m.Title), " ")
+	if title != "" {
 		if i := strings.Index(title, " : "); i >= 0 {
 			title, subtitle = title[:i], title[i+3:]
+		}
+	} else {
+		for _, info := range m.TitleInfos {
+			if info.Type == "" && strings.TrimSpace(info.Title) != "" {
+				title, subtitle = info.Title, info.SubTitle
+				break
+			}
 		}
 	}
 	title, subtitle = cleanTitle(title), cleanTitle(subtitle)
@@ -209,7 +212,7 @@ func authorsOf(m nbMetadata) []string {
 			continue
 		}
 		for _, role := range p.Roles {
-			if role.Name == "cre" || role.Name == "aut" {
+			if authorRoles[role.Name] {
 				authors = append(authors, p.Name)
 				break
 			}
@@ -233,6 +236,25 @@ func authorsOf(m nbMetadata) []string {
 	return out
 }
 
+// Role codes NB uses for the author of the work. Everything else, such as translators ("trl",
+// "overs"), editors ("edt", "red") and illustrators ("ill"), is left out.
+var authorRoles = map[string]bool{"cre": true, "aut": true, "creator": true, "author": true}
+
+// creditsAuthor reports whether anyone credited on the record, in any role, has the surname.
+func creditsAuthor(m nbMetadata, surname string) bool {
+	want := fold(surname)
+	names := append([]string{}, m.Creators...)
+	for _, p := range m.People {
+		names = append(names, p.Name)
+	}
+	for _, name := range names {
+		if strings.Contains(fold(name), want) {
+			return true
+		}
+	}
+	return false
+}
+
 var (
 	parenthetical = regexp.MustCompile(`\s*\([^)]*\)`)
 	lifeDates     = regexp.MustCompile(`,?\s*\d{3,4}\s*-\s*(\d{3,4})?\s*$`)
@@ -241,6 +263,7 @@ var (
 // personName turns "Rowling, J.K. (Joanne Kathleen), 1965-" into "J.K. Rowling".
 func personName(raw string) string {
 	name := parenthetical.ReplaceAllString(raw, "")
+	name = strings.NewReplacer("[", "", "]", "").Replace(name)
 	name = strings.TrimSpace(lifeDates.ReplaceAllString(name, ""))
 	name = strings.TrimRight(name, " ,")
 	if last, first, ok := strings.Cut(name, ", "); ok && !strings.Contains(first, ",") {
@@ -268,13 +291,19 @@ var languageCodes = map[string]string{
 	"isl": "is", "dut": "nl", "nld": "nl", "rus": "ru", "pol": "pl", "sme": "se", "por": "pt",
 }
 
+// languageOf answers the language of the text. That is the first language NB lists; later ones are
+// often the original's or the catalogue's ("cze", "nob" is a Czech edition). An unknown code answers "".
 func languageOf(m nbMetadata) string {
-	for _, l := range m.Languages {
-		if code := languageCodes[strings.ToLower(strings.TrimSpace(l.Code))]; code != "" {
-			return code
-		}
+	if len(m.Languages) == 0 {
+		return ""
 	}
-	return ""
+	return languageCodes[strings.ToLower(strings.TrimSpace(m.Languages[0].Code))]
+}
+
+// isNorwegian reports whether the text is in Norwegian, Bokmål or Nynorsk.
+func isNorwegian(m nbMetadata) bool {
+	code := languageOf(m)
+	return code == "no" || code == "nn"
 }
 
 func genresOf(m nbMetadata) []string {

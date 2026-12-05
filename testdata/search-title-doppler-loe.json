@@ -1,0 +1,495 @@
+{
+ "page": {
+  "number": 0,
+  "size": 20,
+  "totalElements": 7,
+  "totalPages": 1
+ },
+ "_embedded": {
+  "items": [
+   {
+    "id": "60eb7acbccb11ba9bdd74e6f9c1bd405",
+    "_links": {},
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9781788545891"
+      ],
+      "sesamId": "60eb7acbccb11ba9bdd74e6f9c1bd405"
+     },
+     "title": "Doppler",
+     "titleInfos": [
+      {
+       "title": "Doppler"
+      },
+      {
+       "displayLabel": "Originaltittel:",
+       "title": "Doppler",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "date": "1969-",
+       "name": "Loe, Erlend",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "date": "1948-",
+       "name": "Bartlett, Don",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      },
+      {
+       "name": "Shaw, Don",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "Head of Zeus",
+      "issued": "2018"
+     },
+     "languages": [
+      {
+       "code": "eng"
+      },
+      {
+       "code": "nob",
+       "objectPart": "translation"
+      }
+     ],
+     "pageCount": 0,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner"
+      ]
+     }
+    }
+   },
+   {
+    "id": "c5431dd6645011e6bf6db46cfb7416c2",
+    "_links": {},
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9781781851050"
+      ],
+      "sesamId": "c5431dd6645011e6bf6db46cfb7416c2"
+     },
+     "title": "Doppler",
+     "titleInfos": [
+      {
+       "title": "Doppler"
+      },
+      {
+       "displayLabel": "Originaltittel",
+       "title": "Doppler",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "date": "1969-",
+       "name": "Loe, Erlend",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "date": "1948-",
+       "name": "Bartlett, Don",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      },
+      {
+       "name": "Shaw, Don",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "Head of Zeus",
+      "issued": "2012"
+     },
+     "languages": [
+      {
+       "code": "eng"
+      },
+      {
+       "code": "nob",
+       "objectPart": "translation"
+      }
+     ],
+     "pageCount": 0,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner"
+      ]
+     }
+    }
+   },
+   {
+    "id": "2b6a6f0909cd6eb44fe471c7b4e62c36",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011071506124_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011071506124_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn10": [
+       "8202244773"
+      ],
+      "isbn13": [
+       "9788202244774"
+      ],
+      "sesamId": "2b6a6f0909cd6eb44fe471c7b4e62c36"
+     },
+     "title": "Doppler : roman",
+     "titleInfos": [
+      {
+       "subTitle": "roman",
+       "title": "Doppler"
+      }
+     ],
+     "people": [
+      {
+       "date": "1969-",
+       "name": "Loe, Erlend",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Cappelen",
+      "issued": "2005"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      }
+     ],
+     "pageCount": 173,
+     "series": [
+      "CUB"
+     ],
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner"
+      ]
+     }
+    }
+   },
+   {
+    "id": "6f4692ea5c84c65ef31776da6aa265c9",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011050308037_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011050308037_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn10": [
+       "8202241758",
+       "8202245354",
+       "8202240670",
+       "8252545580"
+      ],
+      "isbn13": [
+       "9788202245351"
+      ],
+      "sesamId": "6f4692ea5c84c65ef31776da6aa265c9"
+     },
+     "title": "Doppler : roman",
+     "titleInfos": [
+      {
+       "subTitle": "roman",
+       "title": "Doppler"
+      }
+     ],
+     "people": [
+      {
+       "date": "1969-",
+       "name": "Loe, Erlend",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ],
+       "usage": "primary"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Cappelen",
+      "issued": "2004"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      }
+     ],
+     "pageCount": 177,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner"
+      ]
+     }
+    }
+   },
+   {
+    "id": "8d37945c698258af40384ef1aef2ad7d",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2018062707053_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2018062707053_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9788202425975"
+      ],
+      "sesamId": "8d37945c698258af40384ef1aef2ad7d"
+     },
+     "title": "Doppler : roman",
+     "titleInfos": [
+      {
+       "subTitle": "roman",
+       "title": "Doppler"
+      }
+     ],
+     "people": [
+      {
+       "date": "1969-",
+       "name": "Loe, Erlend",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Cappelen Damm",
+      "issued": "2013"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      }
+     ],
+     "pageCount": 166,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner"
+      ]
+     }
+    }
+   },
+   {
+    "id": "f4b271f603886325c9611e84c76eae78",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2022081048685_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2022081048685_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9788074735233"
+      ],
+      "sesamId": "f4b271f603886325c9611e84c76eae78"
+     },
+     "title": "Doppler",
+     "titleInfos": [
+      {
+       "title": "Doppler"
+      },
+      {
+       "displayLabel": "Originaltittel:",
+       "title": "Doppler",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "date": "1969-",
+       "name": "Loe, Erlend",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "date": "1974-",
+       "name": "Krištůfková, Kateřina",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "Kniha Zlín",
+      "issued": "2017"
+     },
+     "languages": [
+      {
+       "code": "cze"
+      },
+      {
+       "code": "nob",
+       "objectPart": "translation"
+      }
+     ],
+     "pageCount": 177,
+     "series": [
+      "Fleet"
+     ],
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner"
+      ]
+     }
+    }
+   },
+   {
+    "id": "35b75df859be0020c48e24054f602c97",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2018120368002_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2018120368002_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "sesamId": "35b75df859be0020c48e24054f602c97"
+     },
+     "title": "Doppler : etter en roman av Erlend Loe",
+     "titleInfos": [
+      {
+       "subTitle": "etter en roman av Erlend Loe",
+       "title": "Doppler"
+      }
+     ],
+     "people": [
+      {
+       "date": "1965-",
+       "name": "Schønberg, Geir",
+       "roles": [
+        {
+         "name": "edt",
+         "description": "Redaktør"
+        }
+       ]
+      },
+      {
+       "date": "1969-",
+       "name": "Loe, Erlend",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "Trøndelag teater",
+      "issued": "2016"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      }
+     ],
+     "pageCount": 4,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Teaterprogrammer"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

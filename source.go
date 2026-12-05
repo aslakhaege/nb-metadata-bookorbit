@@ -362,7 +362,9 @@ func (p *pacer) wait(ctx context.Context) error {
 }
 
 // rank maps NB items to books, best first: the asked-for title, then the asked-for author, then
-// editions with an ISBN and a cover, then the newest. NB's own order breaks ties.
+// editions in Norwegian, then editions with an ISBN and a cover, then the newest. NB's own order
+// breaks ties. When an author was asked for, editions that do not credit them are left out: a
+// wrong book is worse than none, since BookOrbit may apply the first match on its own.
 func rank(items []nbItem, title, author, isbn string) []BookMetadata {
 	type scored struct {
 		book  BookMetadata
@@ -379,6 +381,10 @@ func rank(items []nbItem, title, author, isbn string) []BookMetadata {
 			continue
 		}
 		seen[item.ID] = true
+		// An ISBN names the edition exactly, so the author check is only for title searches.
+		if wantSurname != "" && !item.hasISBN(isbn) && !creditsAuthor(item.Metadata, wantSurname) {
+			continue
+		}
 		book := toBook(item, isbn)
 		if book.ProviderID == "" || book.Title == "" {
 			continue
@@ -402,6 +408,9 @@ func rank(items []nbItem, title, author, isbn string) []BookMetadata {
 					break
 				}
 			}
+		}
+		if isNorwegian(item.Metadata) {
+			score += 3
 		}
 		if book.ISBN13 != "" {
 			score += 2

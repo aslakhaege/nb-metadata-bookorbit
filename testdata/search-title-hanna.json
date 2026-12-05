@@ -1,0 +1,562 @@
+{
+ "page": {
+  "number": 0,
+  "size": 20,
+  "totalElements": 138,
+  "totalPages": 7
+ },
+ "_embedded": {
+  "items": [
+   {
+    "id": "58c3af7c559f5935c22cee4ec5bfd9fc",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007042700037_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007042700037_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "sesamId": "58c3af7c559f5935c22cee4ec5bfd9fc"
+     },
+     "title": "Hanna",
+     "titleInfos": [
+      {
+       "title": "Hanna"
+      }
+     ],
+     "people": [
+      {
+       "date": "1930-1990",
+       "name": "Carlson, Camilla",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Aschehoug",
+      "issued": "1965"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      }
+     ],
+     "pageCount": 217,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {}
+    }
+   },
+   {
+    "id": "a79d997029918d6185f482592608b4e8",
+    "_links": {},
+    "metadata": {
+     "identifiers": {
+      "sesamId": "a79d997029918d6185f482592608b4e8"
+     },
+     "title": "Hanna",
+     "titleInfos": [
+      {
+       "title": "Hanna"
+      }
+     ],
+     "people": [
+      {
+       "date": "(f. 28. jan. 1930)",
+       "name": "Carlson, Camilla"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Aschehoug",
+      "issued": "19650101"
+     },
+     "languages": [
+      {
+       "code": "nor"
+      }
+     ],
+     "pageCount": 0,
+     "mediaTypes": [
+      "bøker"
+     ]
+    }
+   },
+   {
+    "id": "0fc2bfbef5b4c7f058af00d69c7e6c99",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2015071308146_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2015071308146_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "sesamId": "0fc2bfbef5b4c7f058af00d69c7e6c99"
+     },
+     "title": "Åsa-Hanna",
+     "titleInfos": [
+      {
+       "title": "Åsa-Hanna"
+      },
+      {
+       "displayLabel": "Originaltittel",
+       "title": "Åsa-Hanna",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "date": "1882-1949",
+       "name": "Wägner, Elin",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "name": "Tschudin, Christian",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "Land og kirke",
+      "issued": "1946"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      },
+      {
+       "code": "swe",
+       "objectPart": "translation"
+      }
+     ],
+     "pageCount": 305,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner"
+      ]
+     }
+    }
+   },
+   {
+    "id": "da0b7d64584818a120cc27fc62bc8c0f",
+    "_links": {},
+    "metadata": {
+     "identifiers": {
+      "sesamId": "da0b7d64584818a120cc27fc62bc8c0f"
+     },
+     "title": "Hanna Winge",
+     "titleInfos": [
+      {
+       "title": "Hanna Winge"
+      }
+     ],
+     "people": [
+      {
+       "date": "1834-1917",
+       "name": "Dietrichson, L. (Lorentz)",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      }
+     ],
+     "originInfo": {
+      "issued": "1896"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      }
+     ],
+     "pageCount": 0,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {}
+    }
+   },
+   {
+    "id": "0ee32e299b3be2fe271e8e2b21ecc81f",
+    "_links": {},
+    "metadata": {
+     "identifiers": {
+      "isbn10": [
+       "9170703388"
+      ],
+      "sesamId": "0ee32e299b3be2fe271e8e2b21ecc81f"
+     },
+     "title": "Hanna : åtta radioandakter",
+     "titleInfos": [
+      {
+       "subTitle": "åtta radioandakter",
+       "title": "Hanna"
+      }
+     ],
+     "people": [
+      {
+       "date": "1950-",
+       "name": "Eggehorn, Ylva",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Gummesson",
+      "issued": "1972"
+     },
+     "languages": [
+      {
+       "code": "swe"
+      }
+     ],
+     "pageCount": 0,
+     "mediaTypes": [
+      "bøker"
+     ]
+    }
+   },
+   {
+    "id": "13cf99ec81996b781c7a7a206a494ee7",
+    "_links": {},
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9789132153532"
+      ],
+      "sesamId": "13cf99ec81996b781c7a7a206a494ee7"
+     },
+     "title": "Hanna och tjuven",
+     "titleInfos": [
+      {
+       "title": "Hanna och tjuven"
+      },
+      {
+       "displayLabel": "Originaltittel",
+       "title": "Hanne og jenta med rulleskøytene",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "date": "1948-",
+       "name": "Røren, Ragnhild",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "name": "Grøstad, Anette",
+       "roles": [
+        {
+         "name": "ill",
+         "description": "Illustratør"
+        }
+       ]
+      },
+      {
+       "name": "Hoelstad, Melinda",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "B. Wahlström",
+      "issued": "2008"
+     },
+     "languages": [
+      {
+       "code": "swe"
+      },
+      {
+       "code": "nob",
+       "objectPart": "translation"
+      }
+     ],
+     "pageCount": 0,
+     "series": [
+      "Läsegrodan, Röd"
+     ],
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner"
+      ]
+     }
+    }
+   },
+   {
+    "id": "1f5c5439cb7bc4ef260a791b47456164",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2022011448071_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2022011448071_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "sesamId": "1f5c5439cb7bc4ef260a791b47456164"
+     },
+     "title": "Tiggar-Hanna : forteljing",
+     "titleInfos": [
+      {
+       "subTitle": "forteljing",
+       "title": "Tiggar-Hanna"
+      }
+     ],
+     "people": [
+      {
+       "name": "Arnhard, A.",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      }
+     ],
+     "originInfo": {
+      "issued": "1887"
+     },
+     "languages": [
+      {
+       "code": "und"
+      }
+     ],
+     "pageCount": 69,
+     "mediaTypes": [
+      "bøker"
+     ]
+    }
+   },
+   {
+    "id": "23f901f7c4bcc5c8b2a502642d6c3c5b",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_pliktmonografi_000024010_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_pliktmonografi_000024010_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9788202802882"
+      ],
+      "sesamId": "23f901f7c4bcc5c8b2a502642d6c3c5b"
+     },
+     "title": "Hanna på sirkus",
+     "titleInfos": [
+      {
+       "title": "Hanna på sirkus"
+      },
+      {
+       "title": "Asta i sirkus Norsk (bokmål)",
+       "type": "uniform"
+      }
+     ],
+     "people": [
+      {
+       "name": "Duedahl, Marie",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "name": "Inigo, Angelica",
+       "roles": [
+        {
+         "name": "ill",
+         "description": "Illustratør"
+        }
+       ]
+      },
+      {
+       "date": "1964-",
+       "name": "Ramm, Ane",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "Cappelen Damm",
+      "issued": "2023"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      },
+      {
+       "code": "dan",
+       "objectPart": "translation"
+      }
+     ],
+     "pageCount": 27,
+     "series": [
+      "Leseunivers"
+     ],
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Lærebøker"
+      ]
+     }
+    }
+   },
+   {
+    "id": "32e932a43bc268b5e50d537dcf702a66",
+    "_links": {},
+    "metadata": {
+     "identifiers": {
+      "sesamId": "32e932a43bc268b5e50d537dcf702a66"
+     },
+     "title": "Hanna Holberg : Roman",
+     "titleInfos": [
+      {
+       "subTitle": "Roman",
+       "title": "Hanna Holberg"
+      }
+     ],
+     "people": [
+      {
+       "name": "Flemming, Hans"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Norden",
+      "issued": "19440101"
+     },
+     "languages": [
+      {
+       "code": "nor"
+      }
+     ],
+     "pageCount": 0,
+     "mediaTypes": [
+      "bøker"
+     ]
+    }
+   },
+   {
+    "id": "39ccfbc27b0948226c932c2624e23e2f",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_pliktmonografi_000050964_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_pliktmonografi_000050964_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9788205615021"
+      ],
+      "sesamId": "39ccfbc27b0948226c932c2624e23e2f"
+     },
+     "title": "Hanna og Hani",
+     "titleInfos": [
+      {
+       "title": "Hanna og Hani"
+      },
+      {
+       "title": "Hanna og Hani",
+       "type": "uniform"
+      }
+     ],
+     "people": [
+      {
+       "date": "1989-",
+       "name": "Miyata-Jancey, Mariko",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ],
+       "usage": "primary"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Gyldendal",
+      "issued": "2025"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      }
+     ],
+     "pageCount": 81,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

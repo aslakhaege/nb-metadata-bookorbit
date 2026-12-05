@@ -22,7 +22,7 @@ Beside BookOrbit, on the same Docker network:
 ```yaml
 services:
   nasjonalbiblioteket:
-    image: ghcr.io/aslakhaege/nasjonalbiblioteket-provider:0.1.0
+    image: ghcr.io/aslakhaege/nasjonalbiblioteket-provider:0.2.0
     restart: unless-stopped
 ```
 
