@@ -1,0 +1,204 @@
+{
+ "page": {
+  "number": 0,
+  "size": 20,
+  "totalElements": 3,
+  "totalPages": 1
+ },
+ "_embedded": {
+  "items": [
+   {
+    "id": "0c866e15d22785ca75c0f68da628b61c",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_pliktmonografi_000020369_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_pliktmonografi_000020369_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9788203397585"
+      ],
+      "sesamId": "0c866e15d22785ca75c0f68da628b61c"
+     },
+     "title": "Blodmåne",
+     "titleInfos": [
+      {
+       "title": "Blodmåne"
+      },
+      {
+       "title": "Blodmåne",
+       "type": "uniform"
+      }
+     ],
+     "people": [
+      {
+       "date": "1960-",
+       "name": "Nesbø, Jo",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ],
+       "usage": "primary"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Aschehoug",
+      "issued": "2023"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      }
+     ],
+     "pageCount": 492,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Krim"
+      ]
+     }
+    }
+   },
+   {
+    "id": "280542de7360389af0827ade654d8647",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_pliktmonografi_000008344_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_pliktmonografi_000008344_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9788252593099",
+       "9788203395185"
+      ],
+      "sesamId": "280542de7360389af0827ade654d8647"
+     },
+     "title": "Blodmåne",
+     "titleInfos": [
+      {
+       "title": "Blodmåne"
+      },
+      {
+       "title": "Blodmåne Norsk",
+       "type": "uniform"
+      }
+     ],
+     "people": [
+      {
+       "date": "1960-",
+       "name": "Nesbø, Jo",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ],
+       "usage": "primary"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Aschehoug",
+      "issued": "2022"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      }
+     ],
+     "pageCount": 492,
+     "series": [
+      "Harry Hole"
+     ],
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner",
+       "Krim"
+      ]
+     }
+    }
+   },
+   {
+    "id": "51e7cbe6d6495410098a3262809aa662",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_pliktmonografi_000073224_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_pliktmonografi_000073224_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9788203462382"
+      ],
+      "sesamId": "51e7cbe6d6495410098a3262809aa662"
+     },
+     "title": "Blodmåne",
+     "titleInfos": [
+      {
+       "title": "Blodmåne"
+      },
+      {
+       "title": "Blodmåne Norsk",
+       "type": "uniform"
+      }
+     ],
+     "people": [
+      {
+       "date": "1960-",
+       "name": "Nesbø, Jo",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ],
+       "usage": "primary"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Aschehoug",
+      "issued": "2026"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      }
+     ],
+     "pageCount": 491,
+     "series": [
+      "Harry Hole Norsk"
+     ],
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Krim",
+       "Romaner"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

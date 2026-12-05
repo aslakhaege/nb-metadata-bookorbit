@@ -1,0 +1,60 @@
+{
+ "id": "4cf25dab00f8c38d0548645ae65e0f6a",
+ "_links": {
+  "thumbnail_custom": {
+   "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2013102106011_C1/full/{width},{height}/0/native.jpg",
+   "templated": true
+  },
+  "thumbnail_large": {
+   "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2013102106011_C1/full/0,200/0/native.jpg"
+  }
+ },
+ "metadata": {
+  "identifiers": {
+   "isbn13": [
+    "9788203195013"
+   ],
+   "sesamId": "4cf25dab00f8c38d0548645ae65e0f6a"
+  },
+  "title": "Hodejegerne",
+  "titleInfos": [
+   {
+    "title": "Hodejegerne"
+   }
+  ],
+  "people": [
+   {
+    "date": "1960-",
+    "name": "Nesbø, Jo",
+    "roles": [
+     {
+      "name": "cre",
+      "description": "Opphaver"
+     }
+    ],
+    "usage": "primary"
+   }
+  ],
+  "originInfo": {
+   "publisher": "Aschehoug",
+   "issued": "2010"
+  },
+  "languages": [
+   {
+    "code": "nob"
+   }
+  ],
+  "pageCount": 245,
+  "series": [
+   "Aschehoug krim"
+  ],
+  "mediaTypes": [
+   "bøker"
+  ],
+  "subject": {
+   "genres": [
+    "Romaner"
+   ]
+  }
+ }
+}

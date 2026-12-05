@@ -1,0 +1,19 @@
+{
+  "key": "nasjonalbiblioteket",
+  "name": "Nasjonalbiblioteket",
+  "summary": "Norwegian books from Nasjonalbiblioteket, the National Library of Norway's catalogue: titles, authors, publishers, series, genres, ISBN lookups, and publisher descriptions and covers.",
+  "image": "ghcr.io/aslakhaege/nasjonalbiblioteket-provider",
+  "version": "0.1.0",
+  "port": 8080,
+  "docsUrl": "https://github.com/aslakhaege/arkno-bookorbit",
+  "homepage": "https://www.nb.no",
+  "color": "#550029",
+  "mediaTypes": [
+    "book"
+  ],
+  "languages": [
+    "no",
+    "nb",
+    "nn"
+  ]
+}

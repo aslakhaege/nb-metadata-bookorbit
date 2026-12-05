@@ -1,0 +1,138 @@
+{
+ "page": {
+  "number": 0,
+  "size": 20,
+  "totalElements": 2,
+  "totalPages": 1
+ },
+ "_embedded": {
+  "items": [
+   {
+    "id": "452e5993d102638ec91eac2723ba5f97",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_pliktmonografi_000042030_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_pliktmonografi_000042030_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9788203450815"
+      ],
+      "sesamId": "452e5993d102638ec91eac2723ba5f97"
+     },
+     "title": "Minnesota : roman",
+     "titleInfos": [
+      {
+       "subTitle": "roman",
+       "title": "Minnesota"
+      },
+      {
+       "title": "Minnesota Norsk",
+       "type": "uniform"
+      }
+     ],
+     "people": [
+      {
+       "date": "1960-",
+       "name": "Nesbø, Jo",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ],
+       "usage": "primary"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Aschehoug",
+      "issued": "2025"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      }
+     ],
+     "pageCount": 413,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner",
+       "Krim"
+      ]
+     }
+    }
+   },
+   {
+    "id": "79a0a39bf4f9325cd40f2a4ddb90222e",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_pliktmonografi_000083068_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_pliktmonografi_000083068_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9788203461095"
+      ],
+      "sesamId": "79a0a39bf4f9325cd40f2a4ddb90222e"
+     },
+     "title": "Minnesota : roman",
+     "titleInfos": [
+      {
+       "subTitle": "roman",
+       "title": "Minnesota"
+      },
+      {
+       "title": "Minnesota",
+       "type": "uniform"
+      }
+     ],
+     "people": [
+      {
+       "date": "1960-",
+       "name": "Nesbø, Jo",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ],
+       "usage": "primary"
+      }
+     ],
+     "originInfo": {
+      "publisher": "Aschehoug",
+      "issued": "2026"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      }
+     ],
+     "pageCount": 413,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Krim",
+       "Romaner"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

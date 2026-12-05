@@ -1,0 +1,622 @@
+{
+ "page": {
+  "number": 0,
+  "size": 20,
+  "totalElements": 15,
+  "totalPages": 1
+ },
+ "_embedded": {
+  "items": [
+   {
+    "id": "b3d9d6e263ca08533a27ea90b9af1e0c",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2009011504085_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2009011504085_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn10": [
+       "8251773954"
+      ],
+      "sesamId": "b3d9d6e263ca08533a27ea90b9af1e0c"
+     },
+     "title": "Harry Potter og de vises stein",
+     "titleInfos": [
+      {
+       "title": "Harry Potter og de vises stein"
+      },
+      {
+       "displayLabel": "Originaltittel",
+       "title": "Harry Potter and the philosopher's stone",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "name": "Rowling, J.K.",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "name": "Høverstad, Torstein Bugge",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "Damm",
+      "issued": "2001"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      },
+      {
+       "code": "eng",
+       "objectPart": "translation"
+      }
+     ],
+     "pageCount": 287,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {}
+    }
+   },
+   {
+    "id": "d03fb056a506ab5069ecfa8b7c6f8833",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2009012004101_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2009012004101_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn10": [
+       "8249604296"
+      ],
+      "sesamId": "d03fb056a506ab5069ecfa8b7c6f8833"
+     },
+     "title": "Harry Potter og de vises stein",
+     "titleInfos": [
+      {
+       "title": "Harry Potter og de vises stein"
+      },
+      {
+       "displayLabel": "Originaltittel",
+       "title": "Harry Potter and the philosopher's stone",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "name": "Rowling, J.K.",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "date": "1944-",
+       "name": "Høverstad, Torstein Bugge",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "Damm",
+      "issued": "2002"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      },
+      {
+       "code": "eng",
+       "objectPart": "translation"
+      }
+     ],
+     "pageCount": 287,
+     "series": [
+      "Damms utvalgte"
+     ],
+     "mediaTypes": [
+      "bøker"
+     ]
+    }
+   },
+   {
+    "id": "32573ef0a90a0a99ac2d13f9e4bd578a",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2020081407001_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2020081407001_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9788202523619"
+      ],
+      "sesamId": "32573ef0a90a0a99ac2d13f9e4bd578a"
+     },
+     "title": "Harry Potter og de vises stein",
+     "titleInfos": [
+      {
+       "title": "Harry Potter og de vises stein"
+      },
+      {
+       "displayLabel": "Originaltittel:",
+       "title": "Harry Potter and the philosopher's stone",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "date": "1965-",
+       "name": "Rowling, J.K. (Joanne Kathleen)",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "date": "1944-",
+       "name": "Høverstad, Torstein Bugge",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "Cappelen Damm",
+      "issued": "2016"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      }
+     ],
+     "pageCount": 297,
+     "mediaTypes": [
+      "bøker"
+     ]
+    }
+   },
+   {
+    "id": "3b76e9cab8efb4c282cd725c08c50cfb",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2013082708159_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2013082708159_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9788252564464"
+      ],
+      "sesamId": "3b76e9cab8efb4c282cd725c08c50cfb"
+     },
+     "title": "Harry Potter og de vises stein",
+     "titleInfos": [
+      {
+       "title": "Harry Potter og de vises stein"
+      },
+      {
+       "displayLabel": "Originaltittel",
+       "title": "Harry Potter and the philosopher's stone",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "date": "1965-",
+       "name": "Rowling, J.K. (Joanne Kathleen)",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "date": "1944-",
+       "name": "Høverstad, Torstein Bugge",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "De norske bokklubbene",
+      "issued": "2009"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      },
+      {
+       "code": "eng",
+       "objectPart": "translation"
+      }
+     ],
+     "pageCount": 321,
+     "series": [
+      "Bokklubbens barnebibliotek"
+     ],
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner"
+      ]
+     }
+    }
+   },
+   {
+    "id": "119e15641c0579b97f70cdd67b4700b7",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011091406117_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011091406117_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn10": [
+       "8204086601"
+      ],
+      "isbn13": [
+       "9788204086600"
+      ],
+      "sesamId": "119e15641c0579b97f70cdd67b4700b7"
+     },
+     "title": "Harry Potter og de vises stein",
+     "titleInfos": [
+      {
+       "title": "Harry Potter og de vises stein"
+      },
+      {
+       "displayLabel": "Originaltittel",
+       "title": "Harry Potter and the philosopher's stone",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "date": "1965-",
+       "name": "Rowling, J.K. (Joanne Kathleen)",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "date": "1944-",
+       "name": "Høverstad, Torstein Bugge",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "Damm",
+      "issued": "2003"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      },
+      {
+       "code": "eng",
+       "objectPart": "translation"
+      }
+     ],
+     "pageCount": 287,
+     "series": [
+      "Damm pocket"
+     ],
+     "mediaTypes": [
+      "bøker"
+     ]
+    }
+   },
+   {
+    "id": "27b23bb0bdc7e60ddb88f02235325400",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2018090507083_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2018090507083_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9788202434687"
+      ],
+      "sesamId": "27b23bb0bdc7e60ddb88f02235325400"
+     },
+     "title": "Harry Potter og de vises stein",
+     "titleInfos": [
+      {
+       "title": "Harry Potter og de vises stein"
+      },
+      {
+       "displayLabel": "Originaltittel",
+       "title": "Harry Potter and the philosopher's stone",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "date": "1965-",
+       "name": "Rowling, J.K. (Joanne Kathleen)",
+       "roles": [
+        {
+         "name": "cre",
+         "description": "Opphaver"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "date": "1944-",
+       "name": "Høverstad, Torstein Bugge",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "Cappelen Damm",
+      "issued": "2014"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      },
+      {
+       "code": "eng",
+       "objectPart": "translation"
+      }
+     ],
+     "pageCount": 293,
+     "series": [
+      "Harry Potter"
+     ],
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner"
+      ]
+     }
+    }
+   },
+   {
+    "id": "32b28478eef997d2219185d5bdef5ada",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2022100748024_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2022100748024_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9788202509156",
+       "9788202513375"
+      ],
+      "sesamId": "32b28478eef997d2219185d5bdef5ada"
+     },
+     "title": "Harry Potter og de vises stein",
+     "titleInfos": [
+      {
+       "title": "Harry Potter og de vises stein"
+      },
+      {
+       "displayLabel": "Originaltittel:",
+       "title": "Harry Potter and the philosopher's stone",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "date": "1965-",
+       "name": "Rowling, J.K. (Joanne Kathleen)",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "date": "1944-",
+       "name": "Høverstad, Torstein Bugge",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "Cappelen Damm",
+      "issued": "2016"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      },
+      {
+       "code": "eng",
+       "objectPart": "translation"
+      }
+     ],
+     "pageCount": 293,
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner"
+      ]
+     }
+    }
+   },
+   {
+    "id": "c6856def4f79ade15857da7c09b18f36",
+    "_links": {
+     "thumbnail_custom": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2021010507653_C1/full/{width},{height}/0/native.jpg",
+      "templated": true
+     },
+     "thumbnail_large": {
+      "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2021010507653_C1/full/0,200/0/native.jpg"
+     }
+    },
+    "metadata": {
+     "identifiers": {
+      "isbn13": [
+       "9788202459772"
+      ],
+      "sesamId": "c6856def4f79ade15857da7c09b18f36"
+     },
+     "title": "Harry Potter og de vises stein",
+     "titleInfos": [
+      {
+       "title": "Harry Potter og de vises stein"
+      },
+      {
+       "displayLabel": "Originaltittel:",
+       "title": "Harry Potter and the philosopher's stone",
+       "type": "alternative"
+      }
+     ],
+     "people": [
+      {
+       "date": "1965-",
+       "name": "Rowling, J.K. (Joanne Kathleen)",
+       "roles": [
+        {
+         "name": "aut",
+         "description": "Forfatter"
+        }
+       ],
+       "usage": "primary"
+      },
+      {
+       "name": "Kay, Jim",
+       "roles": [
+        {
+         "name": "ill",
+         "description": "Illustratør"
+        }
+       ]
+      },
+      {
+       "date": "1944-",
+       "name": "Høverstad, Torstein Bugge",
+       "roles": [
+        {
+         "name": "trl",
+         "description": "Oversetter"
+        }
+       ]
+      }
+     ],
+     "originInfo": {
+      "publisher": "Cappelen Damm",
+      "issued": "2015"
+     },
+     "languages": [
+      {
+       "code": "nob"
+      },
+      {
+       "code": "eng",
+       "objectPart": "translation"
+      }
+     ],
+     "pageCount": 265,
+     "series": [
+      "Harry Potter"
+     ],
+     "mediaTypes": [
+      "bøker"
+     ],
+     "subject": {
+      "genres": [
+       "Romaner"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

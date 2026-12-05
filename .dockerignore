@@ -1,0 +1,6 @@
+.git
+.github
+testdata
+*_test.go
+*.md
+directory-entry.json
