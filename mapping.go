@@ -122,9 +122,9 @@ func toBook(item nbItem, preferISBN string) BookMetadata {
 	return book
 }
 
-// applyContents adds the publisher's description, and swaps NB's scanned cover for the publisher's
-// own, which is in colour and far larger.
-func applyContents(book *BookMetadata, c contentsRecord, coverBase string) {
+// applyContents adds the publisher's description. The cover is chosen by nbSource.chooseCover,
+// since that has to ask the server how each candidate is served.
+func applyContents(book *BookMetadata, c contentsRecord) {
 	description := cleanDescription(c.DescriptionLong)
 	if description == "" {
 		description = cleanDescription(c.DescriptionShort)
@@ -132,13 +132,18 @@ func applyContents(book *BookMetadata, c contentsRecord, coverBase string) {
 	if description != "" {
 		book.Description = description
 	}
-	image := c.ImageOriginal
-	if image == "" {
-		image = c.ImageLarge
+}
+
+// publisherCovers answers the contents service's original cover (often around 1500×2400) and its
+// large one (about 290×450) as full URLs, "" where the record has none.
+func publisherCovers(c contentsRecord, coverBase string) (original, large string) {
+	full := func(path string) string {
+		if path == "" || coverBase == "" {
+			return ""
+		}
+		return coverBase + strings.TrimLeft(path, "/")
 	}
-	if image != "" && coverBase != "" {
-		book.Cover = coverBase + strings.TrimLeft(image, "/")
-	}
+	return full(c.ImageOriginal), full(c.ImageLarge)
 }
 
 func (item nbItem) hasISBN(isbn string) bool {

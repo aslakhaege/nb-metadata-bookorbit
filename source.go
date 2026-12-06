@@ -275,8 +275,46 @@ func (s *nbSource) enrich(ctx context.Context, book *BookMetadata) error {
 	if err != nil || !found {
 		return err
 	}
-	applyContents(book, c, s.cfg.CoverBase)
+	applyContents(book, c)
+	book.Cover = s.chooseCover(ctx, c, book.Cover)
 	return nil
+}
+
+// chooseCover picks a cover BookOrbit can use. BookOrbit refuses a cover whose Content-Type is not
+// image/*, and the contents service serves some originals as application/octet-stream. So: the
+// publisher's original when it is served as an image, else NB's scan (about 1200 pixels tall),
+// else the publisher's small "large" cover when that is served as an image, else nothing.
+func (s *nbSource) chooseCover(ctx context.Context, c contentsRecord, scan string) string {
+	original, large := publisherCovers(c, s.cfg.CoverBase)
+	if original != "" && s.servedAsImage(ctx, original) {
+		return original
+	}
+	if scan != "" {
+		return scan
+	}
+	if large != "" && s.servedAsImage(ctx, large) {
+		return large
+	}
+	return ""
+}
+
+// servedAsImage asks with HEAD whether url answers 200 with an image Content-Type. Any failure
+// counts as no.
+func (s *nbSource) servedAsImage(ctx context.Context, url string) bool {
+	ctx, cancel := context.WithTimeout(ctx, 5*time.Second)
+	defer cancel()
+	req, err := http.NewRequestWithContext(ctx, http.MethodHead, url, nil)
+	if err != nil {
+		return false
+	}
+	req.Header.Set("User-Agent", s.cfg.UserAgent)
+	res, err := s.client.Do(req)
+	if err != nil {
+		return false
+	}
+	res.Body.Close()
+	contentType, _, _ := strings.Cut(res.Header.Get("Content-Type"), ";")
+	return res.StatusCode == http.StatusOK && strings.HasPrefix(strings.ToLower(strings.TrimSpace(contentType)), "image/")
 }
 
 // getJSON fetches url into out. It answers found=false for a 404, a RateLimitedError for a 429 and

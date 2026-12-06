@@ -17,6 +17,10 @@ type fakeUpstream struct {
 	queries   []string
 	nbStatus  int // when set, every NB call answers this status
 	conStatus int // when set, every contents call answers this status
+	// coverTypes is the Content-Type each cover size ("original", "large") is served with;
+	// image/jpg when unset. "missing" answers 404.
+	coverTypes map[string]string
+	base       string // the fake server's URL, set by start
 }
 
 var searchFixtures = map[string]string{
@@ -67,12 +71,24 @@ func (f *fakeUpstream) start(t *testing.T) *nbSource {
 		}
 		serveFixture(t, w, "contents-"+r.URL.Query().Get("isbn"))
 	})
+	mux.HandleFunc("HEAD /files/images/{size}/", func(w http.ResponseWriter, r *http.Request) {
+		contentType := f.coverTypes[r.PathValue("size")]
+		switch contentType {
+		case "missing":
+			w.WriteHeader(http.StatusNotFound)
+			return
+		case "":
+			contentType = "image/jpg"
+		}
+		w.Header().Set("Content-Type", contentType)
+	})
 	server := httptest.NewServer(mux)
 	t.Cleanup(server.Close)
+	f.base = server.URL + "/"
 	return newNBSource(sourceConfig{
 		NBAPI:       server.URL + "/catalog/v1",
 		ContentsAPI: server.URL + "/contents",
-		CoverBase:   "https://covers.example/",
+		CoverBase:   f.base,
 		UserAgent:   "test",
 		Enrich:      true,
 	})
@@ -104,7 +120,8 @@ func serveFixture(t *testing.T, w http.ResponseWriter, name string) {
 }
 
 func TestSearchByISBNFindsTheEditionWithItsDescription(t *testing.T) {
-	source := (&fakeUpstream{}).start(t)
+	upstream := &fakeUpstream{}
+	source := upstream.start(t)
 	result, err := source.Search(context.Background(), Query{ISBN: "978-82-03-19501-3", Limit: 5})
 	if err != nil {
 		t.Fatal(err)
@@ -122,8 +139,69 @@ func TestSearchByISBNFindsTheEditionWithItsDescription(t *testing.T) {
 	if !strings.HasPrefix(book.Description, "Roger Brown er Norges mest vellykkede hodejeger.") {
 		t.Fatalf("description = %q", book.Description)
 	}
-	if book.Cover != "https://covers.example/files/images/original/3/1/9788203195013.jpg" {
+	if book.Cover != upstream.base+"files/images/original/3/1/9788203195013.jpg" {
 		t.Fatalf("cover = %q", book.Cover)
+	}
+}
+
+// BookOrbit refuses a cover not served as image/*, and the contents service serves some originals
+// as application/octet-stream.
+func TestACoverNotServedAsAnImageIsPassedOver(t *testing.T) {
+	const isbn = "9788203195013"
+	search := func(t *testing.T, coverTypes map[string]string) (cover, base string) {
+		upstream := &fakeUpstream{coverTypes: coverTypes}
+		source := upstream.start(t)
+		result, err := source.Search(context.Background(), Query{ISBN: isbn, Limit: 5})
+		if err != nil || len(result.Matches) != 1 {
+			t.Fatalf("result = %+v, err = %v", result, err)
+		}
+		return result.Matches[0].Cover, upstream.base
+	}
+
+	t.Run("an original served as octet-stream gives way to NB's scan", func(t *testing.T) {
+		cover, _ := search(t, map[string]string{"original": "application/octet-stream"})
+		if !strings.HasPrefix(cover, "https://www.nb.no/services/image/resolver/") {
+			t.Fatalf("cover = %q", cover)
+		}
+	})
+	t.Run("a missing original gives way to NB's scan", func(t *testing.T) {
+		cover, _ := search(t, map[string]string{"original": "missing"})
+		if !strings.HasPrefix(cover, "https://www.nb.no/services/image/resolver/") {
+			t.Fatalf("cover = %q", cover)
+		}
+	})
+	t.Run("a Content-Type with parameters still counts as an image", func(t *testing.T) {
+		cover, base := search(t, map[string]string{"original": "Image/JPEG; charset=binary"})
+		if cover != base+"files/images/original/3/1/"+isbn+".jpg" {
+			t.Fatalf("cover = %q", cover)
+		}
+	})
+}
+
+func TestChooseCoverWithoutAScan(t *testing.T) {
+	record := contentsRecord{
+		ImageOriginal: "files/images/original/3/1/9788203195013.jpg",
+		ImageLarge:    "files/images/large/3/1/9788203195013.jpg",
+	}
+	for _, tc := range []struct {
+		name       string
+		coverTypes map[string]string
+		want       string // relative to the fake server; "" for no cover
+	}{
+		{"the large cover when the original is not an image", map[string]string{"original": "application/octet-stream"}, "files/images/large/3/1/9788203195013.jpg"},
+		{"nothing when neither is an image", map[string]string{"original": "application/octet-stream", "large": "text/html"}, ""},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			upstream := &fakeUpstream{coverTypes: tc.coverTypes}
+			source := upstream.start(t)
+			want := ""
+			if tc.want != "" {
+				want = upstream.base + tc.want
+			}
+			if got := source.chooseCover(context.Background(), record, ""); got != want {
+				t.Fatalf("cover = %q, want %q", got, want)
+			}
+		})
 	}
 }
 
