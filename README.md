@@ -22,7 +22,7 @@ Beside BookOrbit, on the same Docker network:
 ```yaml
 services:
   nasjonalbiblioteket:
-    image: ghcr.io/aslakhaege/nasjonalbiblioteket-provider:0.2.0
+    image: ghcr.io/aslakhaege/nasjonalbiblioteket-provider:0.2.1
     restart: unless-stopped
 ```
 
@@ -91,6 +91,11 @@ with `Retry-After` when NB throttles or the queue is long, `502` when NB fails.
   NB's scan of the front cover at 1200 pixels tall, and there is no description. If the contents
   service fails during a search, the answer is marked `partial` so BookOrbit does not cache it as
   complete.
+- **Every cover offered is served as an image.** BookOrbit refuses a cover whose `Content-Type` is
+  not `image/*`, and the contents service serves some originals as `application/octet-stream`. The
+  provider checks the original with a `HEAD` request first. When it is not served as an image, the
+  cover is NB's scan, or, for an edition NB has not scanned, the publisher's small cover
+  (about 290×450) if that is served as an image.
 
 ## Known gaps
 
